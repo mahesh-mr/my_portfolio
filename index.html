@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahesh M R | Flutter Developer</title>
+<meta name="description" content="Flutter developer with 4+ years of experience building healthcare and enterprise mobile apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--surface:#0f1626;--ink:#e8eefc;--muted:#93a1bf;--line:#1f2a44;--accent:#6d8dff;--teal:#22d3ee}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+nav div a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:.95rem}
+nav div a:hover{color:var(--ink)}
+body{background-image:radial-gradient(900px 420px at 15% -5%,rgba(109,141,255,.22),transparent 70%),radial-gradient(700px 360px at 90% 10%,rgba(34,211,238,.14),transparent 70%);background-attachment:fixed}
+.hero{display:block;padding:110px 0 96px;max-width:820px;margin:0 auto 0 max(24px,calc((100vw - 1040px)/2 + 24px))}
+.hero h1{background:linear-gradient(90deg,#fff,#a9bbff 55%,var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-size:clamp(2.8rem,7vw,5rem);font-weight:800;letter-spacing:-.03em}
+.hero p.role{font:600 1.35rem "Bricolage Grotesque",sans-serif;color:var(--teal);margin:14px 0 18px}
+.hero p.lead{color:var(--muted);max-width:52ch;margin:0 0 28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:500;margin:0 10px 10px 0}
+.btn.p{background:linear-gradient(90deg,#5a7bff,#22b8e8);color:#fff}
+.btn.s{border:1.5px solid var(--line);color:var(--ink)}
+.stats{display:flex;gap:28px;margin-top:20px;flex-wrap:wrap}
+.stats div{font-size:.9rem;color:var(--muted)}
+.stats strong{display:block;font:800 1.9rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:2.1rem;margin-bottom:28px}
+.about{max-width:68ch;color:var(--muted)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:12px 36px;padding:26px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .when{color:var(--muted);font-size:.92rem}
+.job h3{font-size:1.35rem}
+.job .co{color:var(--accent);font-weight:500;margin:2px 0 10px}
+.job ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.job li{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:color-mix(in srgb,var(--surface) 85%,transparent);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.card .tag{display:inline-block;margin-top:14px;font-size:.85rem;color:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--surface);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:.93rem}
+.contact p{max-width:52ch;color:var(--muted)}
+.contact .big{font:800 clamp(1.4rem,4vw,2.2rem) "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none;word-break:break-all}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero{padding:64px 24px;margin:0}.job{grid-template-columns:1fr}nav div a:nth-child(n+4){display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Mahesh M R</b><div><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<main>
+<header class="hero">
+  <div>
+    <h1>Mahesh M R</h1>
+    <p class="role">Flutter Developer</p>
+    <p class="lead">I build production mobile apps for healthcare and field teams. Over 4 years I have shipped apps to the Play Store and App Store and kept them reliable with regular updates.</p>
+    <a class="btn p" href="#contact">Get in touch</a><a class="btn s" href="#work">See my work</a>
+    <div class="stats">
+      <div><strong>4+</strong>years with Flutter</div>
+      <div><strong>13</strong>apps delivered</div>
+      <div><strong>60%</strong>lower API latency</div>
+    </div>
+  </div>
+</header>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p class="about">I am a Flutter developer from Thiruvananthapuram, Kerala. I have built healthcare platforms for patients, doctors, clinics, pharmacies and labs, and field-executive apps that let managers see where their teams are in real time. I focus on fast, dependable apps: clean architecture, careful caching and well-designed APIs.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="when">Jan 2024 to Nov 2026<br>Kochi, Kerala</div>
+    <div><h3>Flutter Developer</h3><div class="co">Mediezy Technologies Pvt. Ltd</div>
+    <ul>
+      <li>Built 5 connected healthcare apps (Patient, Doctor, Clinic, Pharmacy, Diagnostic Lab) from a single Flutter codebase for Android and iOS.</li>
+      <li>Cut API response time by 60% and data load time by 45% with BLoC, caching and API optimisation.</li>
+      <li>Delivered 8 custom field-executive apps with live location tracking, tasks, leave and expenses, client visits, orders and payment collection.</li>
+      <li>Integrated Razorpay, OTP and Google Sign-In, FCM push notifications, Google Maps and Mapbox Directions.</li>
+      <li>Published and maintained 5 apps on the Play Store and App Store.</li>
+    </ul></div>
+  </div>
+  <div class="job">
+    <div class="when">Dec 2022 to Nov 2023<br>Bengaluru, Karnataka</div>
+    <div><h3>Flutter Developer</h3><div class="co">Qua Quest Tech Solutions Pvt. Ltd</div>
+    <ul>
+      <li>Developed the e-learning apps ChaloExam (college students) and ChaloHealthCare (healthcare professionals).</li>
+      <li>Built responsive interfaces and a video player; integrated Razorpay and FCM.</li>
+      <li>Used BLoC and Domain-Driven Design with Hive and Shared Preferences for offline support.</li>
+    </ul></div>
+  </div>
+  <div class="job">
+    <div class="when">Jun 2022 to Dec 2022<br>Thiruvananthapuram, Kerala</div>
+    <div><h3>Flutter Developer</h3><div class="co">Arvesions Technologies LLP</div>
+    <ul>
+      <li>Built an FPS (Fair Price Shop) inspection app for Kerala Government officials, with camera access and REST APIs.</li>
+      <li>Built La Metta, a language-learning platform with chapters, bookmarks, video and Razorpay payments.</li>
+      <li>Used GetX and MVVM.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <div class="grid">
+    <div class="card"><h3>Field executive tracking</h3><p>Managers see travel routes, visited locations and distance covered in real time. Includes tasks, expenses, orders and reports. Delivered as 8 custom apps.</p><span class="tag">Google Maps, Mapbox, FCM, background location</span></div>
+    <div class="card"><h3>Healthcare ecosystem</h3><p>Five linked apps covering medical records, appointments, e-prescriptions, lab tests and pharmacy ordering.</p><span class="tag">BLoC, Razorpay, deep linking, geolocation</span></div>
+    <div class="card"><h3>ChaloExam and ChaloHealthCare</h3><p>E-learning apps with a custom video player for students and healthcare professionals.</p><span class="tag">BLoC, DDD, Hive, FCM</span></div>
+    <div class="card"><h3>FPS inspection app</h3><p>Lets Kerala Government officials inspect and monitor ration shop activity in the field.</p><span class="tag">GetX, MVVM, camera, REST</span></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="chips">
+    <span>Flutter</span><span>Dart</span><span>BLoC</span><span>Provider</span><span>GetX</span><span>Clean Architecture</span><span>MVVM</span><span>MVC</span><span>DDD</span><span>REST APIs</span><span>Firebase (FCM, Crashlytics, Cloud Functions)</span><span>Google Maps SDK</span><span>Mapbox</span><span>Razorpay</span><span>Hive</span><span>SQLite</span><span>Background location</span><span>Platform channels</span><span>Git</span><span>CI/CD</span>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Open to Flutter roles and freelance projects. Email is the fastest way to reach me.</p>
+  <a class="big" href="mailto:maheshmr105@gmail.com">maheshmr105@gmail.com</a>
+  <p style="margin-top:14px">+91 62827 94520 &middot; Thiruvananthapuram, Kerala</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Mahesh M R</div></footer>
+</body>
+</html>
